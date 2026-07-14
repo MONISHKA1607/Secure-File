@@ -24,3 +24,7 @@ dashboard-site/.vercel/
 .vercel/
 .env.local
 .env.*.local
+build/
+bin/
+*.o
+*.obj
